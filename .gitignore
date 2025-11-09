@@ -1,0 +1,19 @@
+# Entornos virtuales
+venv/
+ENV/
+
+# Archivos de IDE
+.vscode/
+.idea/
+
+# Archivos de datos temporales
+*.log
+*.tmp
+
+# Archivos de caché de Python
+__pycache__/
+*.pyc
+
+# Archivos de datos generados
+data/*.csv
+data/*.json
